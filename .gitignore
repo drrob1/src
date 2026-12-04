@@ -39,7 +39,6 @@ solitaire/
 github.com/
 go.mod
 go.sum
-vendor/
 few/testdata/
 detox/testdata/
 duf/

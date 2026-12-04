@@ -1,0 +1,973 @@
+# fyne.io/fyne v1.4.3
+## explicit; go 1.12
+fyne.io/fyne
+fyne.io/fyne/app
+fyne.io/fyne/canvas
+fyne.io/fyne/driver/desktop
+fyne.io/fyne/driver/mobile
+fyne.io/fyne/internal
+fyne.io/fyne/internal/app
+fyne.io/fyne/internal/cache
+fyne.io/fyne/internal/driver
+fyne.io/fyne/internal/driver/glfw
+fyne.io/fyne/internal/driver/gomobile
+fyne.io/fyne/internal/painter
+fyne.io/fyne/internal/painter/gl
+fyne.io/fyne/internal/painter/software
+fyne.io/fyne/internal/test
+fyne.io/fyne/internal/widget
+fyne.io/fyne/layout
+fyne.io/fyne/storage
+fyne.io/fyne/test
+fyne.io/fyne/theme
+fyne.io/fyne/widget
+# fyne.io/fyne/v2 v2.8.3
+## explicit; go 1.22.0
+fyne.io/fyne/v2
+fyne.io/fyne/v2/app
+fyne.io/fyne/v2/canvas
+fyne.io/fyne/v2/container
+fyne.io/fyne/v2/data/binding
+fyne.io/fyne/v2/dialog
+fyne.io/fyne/v2/driver
+fyne.io/fyne/v2/driver/desktop
+fyne.io/fyne/v2/driver/embedded
+fyne.io/fyne/v2/driver/mobile
+fyne.io/fyne/v2/driver/software
+fyne.io/fyne/v2/internal
+fyne.io/fyne/v2/internal/animation
+fyne.io/fyne/v2/internal/app
+fyne.io/fyne/v2/internal/async
+fyne.io/fyne/v2/internal/build
+fyne.io/fyne/v2/internal/cache
+fyne.io/fyne/v2/internal/color
+fyne.io/fyne/v2/internal/driver
+fyne.io/fyne/v2/internal/driver/common
+fyne.io/fyne/v2/internal/driver/embedded
+fyne.io/fyne/v2/internal/driver/glfw
+fyne.io/fyne/v2/internal/driver/mobile
+fyne.io/fyne/v2/internal/driver/mobile/app
+fyne.io/fyne/v2/internal/driver/mobile/app/callfn
+fyne.io/fyne/v2/internal/driver/mobile/event/key
+fyne.io/fyne/v2/internal/driver/mobile/event/lifecycle
+fyne.io/fyne/v2/internal/driver/mobile/event/mouse
+fyne.io/fyne/v2/internal/driver/mobile/event/paint
+fyne.io/fyne/v2/internal/driver/mobile/event/size
+fyne.io/fyne/v2/internal/driver/mobile/event/touch
+fyne.io/fyne/v2/internal/driver/mobile/gl
+fyne.io/fyne/v2/internal/driver/mobile/mobileinit
+fyne.io/fyne/v2/internal/metadata
+fyne.io/fyne/v2/internal/painter
+fyne.io/fyne/v2/internal/painter/gl
+fyne.io/fyne/v2/internal/painter/software
+fyne.io/fyne/v2/internal/repository
+fyne.io/fyne/v2/internal/repository/mime
+fyne.io/fyne/v2/internal/scale
+fyne.io/fyne/v2/internal/scheduler
+fyne.io/fyne/v2/internal/svg
+fyne.io/fyne/v2/internal/test
+fyne.io/fyne/v2/internal/theme
+fyne.io/fyne/v2/internal/widget
+fyne.io/fyne/v2/lang
+fyne.io/fyne/v2/layout
+fyne.io/fyne/v2/storage
+fyne.io/fyne/v2/storage/repository
+fyne.io/fyne/v2/test
+fyne.io/fyne/v2/theme
+fyne.io/fyne/v2/widget
+# fyne.io/systray v1.12.3-0.20260810170012-af4e8e793ec4
+## explicit; go 1.19
+fyne.io/systray
+fyne.io/systray/internal/generated/menu
+fyne.io/systray/internal/generated/notifier
+# git.sr.ht/~jackmordaunt/go-toast v1.1.2
+## explicit; go 1.20
+git.sr.ht/~jackmordaunt/go-toast
+git.sr.ht/~jackmordaunt/go-toast/internal/winrt/data/xml/dom
+git.sr.ht/~jackmordaunt/go-toast/internal/winrt/ui/notifications
+git.sr.ht/~jackmordaunt/go-toast/tmpl
+git.sr.ht/~jackmordaunt/go-toast/wintoast
+# github.com/BurntSushi/toml v1.6.0
+## explicit; go 1.18
+github.com/BurntSushi/toml
+github.com/BurntSushi/toml/internal
+# github.com/FyshOS/fancyfs v0.0.1
+## explicit; go 1.19
+github.com/FyshOS/fancyfs
+# github.com/JamesHovious/w32 v1.2.0
+## explicit; go 1.14
+github.com/JamesHovious/w32
+# github.com/MichaelTJones/walk v0.0.0-20161122175330-4748e29d5718
+## explicit
+github.com/MichaelTJones/walk
+# github.com/PullRequestInc/go-gpt3 v1.2.0
+## explicit; go 1.13
+github.com/PullRequestInc/go-gpt3
+# github.com/alecthomas/template v0.0.0-20190718012654-fb15b899a751
+## explicit
+github.com/alecthomas/template
+github.com/alecthomas/template/parse
+# github.com/alecthomas/units v0.0.0-20240927000941-0f3dac36c52b
+## explicit; go 1.15
+github.com/alecthomas/units
+# github.com/alexbrainman/printer v0.0.0-20200912035444-f40f26f0bdeb
+## explicit; go 1.16
+github.com/alexbrainman/printer
+# github.com/anthonynsimon/bild v0.17.1
+## explicit; go 1.25.0
+github.com/anthonynsimon/bild/blur
+github.com/anthonynsimon/bild/clone
+github.com/anthonynsimon/bild/convolution
+github.com/anthonynsimon/bild/parallel
+# github.com/audrenbdb/goforeground v0.0.0-20220126120304-39261aeee000
+## explicit; go 1.16
+github.com/audrenbdb/goforeground
+# github.com/aws/aws-sdk-go v1.55.8
+## explicit; go 1.19
+github.com/aws/aws-sdk-go/aws
+github.com/aws/aws-sdk-go/aws/arn
+github.com/aws/aws-sdk-go/aws/auth/bearer
+github.com/aws/aws-sdk-go/aws/awserr
+github.com/aws/aws-sdk-go/aws/awsutil
+github.com/aws/aws-sdk-go/aws/client
+github.com/aws/aws-sdk-go/aws/client/metadata
+github.com/aws/aws-sdk-go/aws/corehandlers
+github.com/aws/aws-sdk-go/aws/credentials
+github.com/aws/aws-sdk-go/aws/credentials/ec2rolecreds
+github.com/aws/aws-sdk-go/aws/credentials/endpointcreds
+github.com/aws/aws-sdk-go/aws/credentials/processcreds
+github.com/aws/aws-sdk-go/aws/credentials/ssocreds
+github.com/aws/aws-sdk-go/aws/credentials/stscreds
+github.com/aws/aws-sdk-go/aws/csm
+github.com/aws/aws-sdk-go/aws/defaults
+github.com/aws/aws-sdk-go/aws/ec2metadata
+github.com/aws/aws-sdk-go/aws/endpoints
+github.com/aws/aws-sdk-go/aws/request
+github.com/aws/aws-sdk-go/aws/session
+github.com/aws/aws-sdk-go/aws/signer/v4
+github.com/aws/aws-sdk-go/internal/context
+github.com/aws/aws-sdk-go/internal/ini
+github.com/aws/aws-sdk-go/internal/s3shared
+github.com/aws/aws-sdk-go/internal/s3shared/arn
+github.com/aws/aws-sdk-go/internal/s3shared/s3err
+github.com/aws/aws-sdk-go/internal/sdkio
+github.com/aws/aws-sdk-go/internal/sdkmath
+github.com/aws/aws-sdk-go/internal/sdkrand
+github.com/aws/aws-sdk-go/internal/sdkuri
+github.com/aws/aws-sdk-go/internal/shareddefaults
+github.com/aws/aws-sdk-go/internal/strings
+github.com/aws/aws-sdk-go/internal/sync/singleflight
+github.com/aws/aws-sdk-go/private/checksum
+github.com/aws/aws-sdk-go/private/protocol
+github.com/aws/aws-sdk-go/private/protocol/eventstream
+github.com/aws/aws-sdk-go/private/protocol/eventstream/eventstreamapi
+github.com/aws/aws-sdk-go/private/protocol/json/jsonutil
+github.com/aws/aws-sdk-go/private/protocol/jsonrpc
+github.com/aws/aws-sdk-go/private/protocol/query
+github.com/aws/aws-sdk-go/private/protocol/query/queryutil
+github.com/aws/aws-sdk-go/private/protocol/rest
+github.com/aws/aws-sdk-go/private/protocol/restjson
+github.com/aws/aws-sdk-go/private/protocol/restxml
+github.com/aws/aws-sdk-go/private/protocol/xml/xmlutil
+github.com/aws/aws-sdk-go/service/s3
+github.com/aws/aws-sdk-go/service/sso
+github.com/aws/aws-sdk-go/service/sso/ssoiface
+github.com/aws/aws-sdk-go/service/ssooidc
+github.com/aws/aws-sdk-go/service/sts
+github.com/aws/aws-sdk-go/service/sts/stsiface
+# github.com/aymerick/douceur v0.2.0
+## explicit
+github.com/aymerick/douceur/css
+github.com/aymerick/douceur/parser
+# github.com/carmark/pseudo-terminal-go v0.0.0-20151106093136-5a48ae24c6f5
+## explicit
+github.com/carmark/pseudo-terminal-go/terminal
+# github.com/cavaliergopher/grab/v3 v3.0.1
+## explicit; go 1.14
+github.com/cavaliergopher/grab/v3
+github.com/cavaliergopher/grab/v3/pkg/bps
+# github.com/chai2010/webp v1.4.0
+## explicit; go 1.17
+github.com/chai2010/webp
+# github.com/clipperhouse/uax29/v2 v2.7.0
+## explicit; go 1.18
+github.com/clipperhouse/uax29/v2/graphemes
+# github.com/common-nighthawk/go-figure v0.0.0-20210622060536-734e95fb86be
+## explicit
+github.com/common-nighthawk/go-figure
+# github.com/daviddengcn/go-colortext v1.0.0
+## explicit; go 1.14
+github.com/daviddengcn/go-colortext
+github.com/daviddengcn/go-colortext/fmt
+# github.com/dblohm7/wingoes v0.0.0-20260526185140-fb298caac7ca
+## explicit; go 1.25.0
+github.com/dblohm7/wingoes
+github.com/dblohm7/wingoes/com
+# github.com/dimiro1/banner v1.1.0
+## explicit; go 1.11
+github.com/dimiro1/banner
+# github.com/disintegration/imaging v1.6.2
+## explicit
+github.com/disintegration/imaging
+# github.com/ebitengine/oto/v3 v3.5.1
+## explicit; go 1.25.0
+github.com/ebitengine/oto/v3
+github.com/ebitengine/oto/v3/internal/mux
+github.com/ebitengine/oto/v3/internal/oboe
+# github.com/ebitengine/purego v0.11.3
+## explicit; go 1.25.0
+github.com/ebitengine/purego
+github.com/ebitengine/purego/internal/cgo
+github.com/ebitengine/purego/internal/fakecgo
+github.com/ebitengine/purego/internal/strings
+github.com/ebitengine/purego/objc
+# github.com/esiqveland/notify v0.14.0
+## explicit; go 1.13
+github.com/esiqveland/notify
+# github.com/evilsocket/islazy v1.11.0
+## explicit; go 1.19
+github.com/evilsocket/islazy/zip
+# github.com/faiface/beep v1.1.0
+## explicit; go 1.14
+github.com/faiface/beep
+github.com/faiface/beep/mp3
+github.com/faiface/beep/speaker
+# github.com/frankban/quicktest v1.14.6
+## explicit; go 1.13
+github.com/frankban/quicktest
+# github.com/fsnotify/fsnotify v1.10.1
+## explicit; go 1.23
+github.com/fsnotify/fsnotify
+github.com/fsnotify/fsnotify/internal
+# github.com/fumiama/go-docx v0.0.0-20250506085032-0c30fd09304b
+## explicit; go 1.20
+github.com/fumiama/go-docx
+# github.com/fumiama/imgsz v0.0.4
+## explicit; go 1.17
+github.com/fumiama/imgsz
+# github.com/fyne-io/gl-js v0.2.1-0.20260315212741-029c47fd27e8
+## explicit; go 1.19
+github.com/fyne-io/gl-js
+# github.com/fyne-io/glfw-js v0.4.0
+## explicit; go 1.19
+github.com/fyne-io/glfw-js
+# github.com/fyne-io/image v0.1.1
+## explicit; go 1.19
+github.com/fyne-io/image/ico
+# github.com/fyne-io/mobile v0.1.2
+## explicit; go 1.11
+github.com/fyne-io/mobile/app
+github.com/fyne-io/mobile/app/internal/callfn
+github.com/fyne-io/mobile/event/key
+github.com/fyne-io/mobile/event/lifecycle
+github.com/fyne-io/mobile/event/paint
+github.com/fyne-io/mobile/event/size
+github.com/fyne-io/mobile/event/touch
+github.com/fyne-io/mobile/exp/f32
+github.com/fyne-io/mobile/geom
+github.com/fyne-io/mobile/gl
+github.com/fyne-io/mobile/internal/mobileinit
+# github.com/fyne-io/oksvg v0.2.1-0.20260918172519-a9af55fa95d9
+## explicit; go 1.19
+github.com/fyne-io/oksvg
+# github.com/gdamore/encoding v1.0.1
+## explicit; go 1.9
+github.com/gdamore/encoding
+# github.com/gdamore/tcell v1.4.1
+## explicit; go 1.12
+github.com/gdamore/tcell
+github.com/gdamore/tcell/encoding
+github.com/gdamore/tcell/terminfo
+github.com/gdamore/tcell/terminfo/a/adm3a
+github.com/gdamore/tcell/terminfo/a/aixterm
+github.com/gdamore/tcell/terminfo/a/alacritty
+github.com/gdamore/tcell/terminfo/a/ansi
+github.com/gdamore/tcell/terminfo/a/aterm
+github.com/gdamore/tcell/terminfo/b/beterm
+github.com/gdamore/tcell/terminfo/b/bsdos_pc
+github.com/gdamore/tcell/terminfo/base
+github.com/gdamore/tcell/terminfo/c/cygwin
+github.com/gdamore/tcell/terminfo/d/d200
+github.com/gdamore/tcell/terminfo/d/d210
+github.com/gdamore/tcell/terminfo/d/dtterm
+github.com/gdamore/tcell/terminfo/dynamic
+github.com/gdamore/tcell/terminfo/e/emacs
+github.com/gdamore/tcell/terminfo/e/eterm
+github.com/gdamore/tcell/terminfo/extended
+github.com/gdamore/tcell/terminfo/g/gnome
+github.com/gdamore/tcell/terminfo/h/hpterm
+github.com/gdamore/tcell/terminfo/h/hz1500
+github.com/gdamore/tcell/terminfo/k/konsole
+github.com/gdamore/tcell/terminfo/k/kterm
+github.com/gdamore/tcell/terminfo/l/linux
+github.com/gdamore/tcell/terminfo/p/pcansi
+github.com/gdamore/tcell/terminfo/r/rxvt
+github.com/gdamore/tcell/terminfo/s/screen
+github.com/gdamore/tcell/terminfo/s/simpleterm
+github.com/gdamore/tcell/terminfo/s/sun
+github.com/gdamore/tcell/terminfo/t/termite
+github.com/gdamore/tcell/terminfo/t/tvi910
+github.com/gdamore/tcell/terminfo/t/tvi912
+github.com/gdamore/tcell/terminfo/t/tvi921
+github.com/gdamore/tcell/terminfo/t/tvi925
+github.com/gdamore/tcell/terminfo/t/tvi950
+github.com/gdamore/tcell/terminfo/t/tvi970
+github.com/gdamore/tcell/terminfo/v/vt100
+github.com/gdamore/tcell/terminfo/v/vt102
+github.com/gdamore/tcell/terminfo/v/vt220
+github.com/gdamore/tcell/terminfo/v/vt320
+github.com/gdamore/tcell/terminfo/v/vt400
+github.com/gdamore/tcell/terminfo/v/vt420
+github.com/gdamore/tcell/terminfo/v/vt52
+github.com/gdamore/tcell/terminfo/w/wy50
+github.com/gdamore/tcell/terminfo/w/wy60
+github.com/gdamore/tcell/terminfo/w/wy99_ansi
+github.com/gdamore/tcell/terminfo/x/xfce
+github.com/gdamore/tcell/terminfo/x/xnuppc
+github.com/gdamore/tcell/terminfo/x/xterm
+github.com/gdamore/tcell/terminfo/x/xterm_kitty
+# github.com/gdamore/tcell/v2 v2.13.10
+## explicit; go 1.24.0
+github.com/gdamore/tcell/v2
+github.com/gdamore/tcell/v2/terminfo
+github.com/gdamore/tcell/v2/terminfo/a/aixterm
+github.com/gdamore/tcell/v2/terminfo/a/alacritty
+github.com/gdamore/tcell/v2/terminfo/a/ansi
+github.com/gdamore/tcell/v2/terminfo/base
+github.com/gdamore/tcell/v2/terminfo/c/cygwin
+github.com/gdamore/tcell/v2/terminfo/d/dtterm
+github.com/gdamore/tcell/v2/terminfo/dynamic
+github.com/gdamore/tcell/v2/terminfo/e/emacs
+github.com/gdamore/tcell/v2/terminfo/extended
+github.com/gdamore/tcell/v2/terminfo/f/foot
+github.com/gdamore/tcell/v2/terminfo/g/gnome
+github.com/gdamore/tcell/v2/terminfo/k/konsole
+github.com/gdamore/tcell/v2/terminfo/k/kterm
+github.com/gdamore/tcell/v2/terminfo/l/linux
+github.com/gdamore/tcell/v2/terminfo/p/pcansi
+github.com/gdamore/tcell/v2/terminfo/r/rxvt
+github.com/gdamore/tcell/v2/terminfo/s/screen
+github.com/gdamore/tcell/v2/terminfo/s/simpleterm
+github.com/gdamore/tcell/v2/terminfo/s/sun
+github.com/gdamore/tcell/v2/terminfo/t/tmux
+github.com/gdamore/tcell/v2/terminfo/v/vt100
+github.com/gdamore/tcell/v2/terminfo/v/vt102
+github.com/gdamore/tcell/v2/terminfo/v/vt220
+github.com/gdamore/tcell/v2/terminfo/v/vt320
+github.com/gdamore/tcell/v2/terminfo/v/vt400
+github.com/gdamore/tcell/v2/terminfo/v/vt420
+github.com/gdamore/tcell/v2/terminfo/x/xfce
+github.com/gdamore/tcell/v2/terminfo/x/xterm
+github.com/gdamore/tcell/v2/terminfo/x/xterm_ghostty
+github.com/gdamore/tcell/v2/terminfo/x/xterm_kitty
+# github.com/gen2brain/beeep v0.12.0
+## explicit; go 1.21
+github.com/gen2brain/beeep
+# github.com/gen2brain/shm v0.2.2
+## explicit; go 1.21
+github.com/gen2brain/shm
+# github.com/gizak/termui/v3 v3.1.0
+## explicit
+github.com/gizak/termui/v3
+github.com/gizak/termui/v3/drawille
+github.com/gizak/termui/v3/widgets
+# github.com/go-gl/gl v0.0.0-20260331235117-4566fea9a276
+## explicit; go 1.12
+github.com/go-gl/gl/v2.1/gl
+github.com/go-gl/gl/v2.1/gl/KHR
+github.com/go-gl/gl/v3.1/gles2
+github.com/go-gl/gl/v3.1/gles2/KHR
+github.com/go-gl/gl/v3.2-core/gl
+github.com/go-gl/gl/v3.2-core/gl/KHR
+# github.com/go-gl/glfw/v3.3/glfw v0.0.0-20260823155953-d41da22a9587
+## explicit; go 1.19
+github.com/go-gl/glfw/v3.3/glfw
+github.com/go-gl/glfw/v3.3/glfw/glfw/deps
+github.com/go-gl/glfw/v3.3/glfw/glfw/deps/glad
+github.com/go-gl/glfw/v3.3/glfw/glfw/deps/mingw
+github.com/go-gl/glfw/v3.3/glfw/glfw/deps/vs2008
+github.com/go-gl/glfw/v3.3/glfw/glfw/include/GLFW
+github.com/go-gl/glfw/v3.3/glfw/glfw/src
+# github.com/go-gl/glfw/v3.4/glfw v0.1.0-pre.2
+## explicit; go 1.19
+github.com/go-gl/glfw/v3.4/glfw
+github.com/go-gl/glfw/v3.4/glfw/glfw/deps
+github.com/go-gl/glfw/v3.4/glfw/glfw/deps/glad
+github.com/go-gl/glfw/v3.4/glfw/glfw/deps/mingw
+github.com/go-gl/glfw/v3.4/glfw/glfw/deps/wayland
+github.com/go-gl/glfw/v3.4/glfw/glfw/include
+github.com/go-gl/glfw/v3.4/glfw/glfw/include/GLFW
+github.com/go-gl/glfw/v3.4/glfw/glfw/src
+# github.com/go-ole/go-ole v1.3.0
+## explicit; go 1.12
+github.com/go-ole/go-ole
+github.com/go-ole/go-ole/oleutil
+# github.com/go-text/render v0.2.1
+## explicit; go 1.19
+github.com/go-text/render
+# github.com/go-text/typesetting v0.3.5
+## explicit; go 1.19
+github.com/go-text/typesetting/bidi
+github.com/go-text/typesetting/di
+github.com/go-text/typesetting/font
+github.com/go-text/typesetting/font/cff
+github.com/go-text/typesetting/font/cff/interpreter
+github.com/go-text/typesetting/font/opentype
+github.com/go-text/typesetting/font/opentype/tables
+github.com/go-text/typesetting/fontscan
+github.com/go-text/typesetting/harfbuzz
+github.com/go-text/typesetting/internal/unicodedata
+github.com/go-text/typesetting/language
+github.com/go-text/typesetting/segmenter
+github.com/go-text/typesetting/shaping
+# github.com/go-vgo/robotgo v1.3.8
+## explicit; go 1.26.0
+github.com/go-vgo/robotgo
+github.com/go-vgo/robotgo/clipboard
+github.com/go-vgo/robotgo/darwin
+github.com/go-vgo/robotgo/internal/dialog
+github.com/go-vgo/robotgo/internal/wlcursor
+github.com/go-vgo/robotgo/libei
+github.com/go-vgo/robotgo/pub
+github.com/go-vgo/robotgo/wayland
+github.com/go-vgo/robotgo/wayland/internal/protocols/wlr_foreign_toplevel
+github.com/go-vgo/robotgo/wayland/internal/protocols/wlr_screencopy
+github.com/go-vgo/robotgo/wayland/internal/protocols/wlr_virtual_keyboard
+github.com/go-vgo/robotgo/wayland/internal/protocols/wlr_virtual_pointer
+github.com/go-vgo/robotgo/win
+github.com/go-vgo/robotgo/x11
+# github.com/go-viper/mapstructure/v2 v2.5.0
+## explicit; go 1.18
+github.com/go-viper/mapstructure/v2
+github.com/go-viper/mapstructure/v2/internal/errors
+# github.com/godbus/dbus/v5 v5.2.4
+## explicit; go 1.20
+github.com/godbus/dbus/v5
+github.com/godbus/dbus/v5/introspect
+github.com/godbus/dbus/v5/prop
+# github.com/godoes/printers v0.1.4
+## explicit; go 1.17
+github.com/godoes/printers
+# github.com/goki/freetype v1.0.5
+## explicit; go 1.18
+github.com/goki/freetype
+github.com/goki/freetype/raster
+github.com/goki/freetype/truetype
+# github.com/gonutz/w32/v2 v2.12.1
+## explicit; go 1.11
+github.com/gonutz/w32/v2
+# github.com/google/btree v1.1.3
+## explicit; go 1.18
+github.com/google/btree
+# github.com/google/go-cmp v0.7.0
+## explicit; go 1.21
+github.com/google/go-cmp/cmp
+github.com/google/go-cmp/cmp/cmpopts
+github.com/google/go-cmp/cmp/internal/diff
+github.com/google/go-cmp/cmp/internal/flags
+github.com/google/go-cmp/cmp/internal/function
+github.com/google/go-cmp/cmp/internal/value
+# github.com/google/go-github/v47 v47.1.0
+## explicit; go 1.17
+github.com/google/go-github/v47/github
+# github.com/google/go-github/v57 v57.0.0
+## explicit; go 1.17
+github.com/google/go-github/v57/github
+# github.com/google/go-querystring v1.2.0
+## explicit; go 1.13
+github.com/google/go-querystring/query
+# github.com/google/uuid v1.6.0
+## explicit
+github.com/google/uuid
+# github.com/gopherjs/gopherjs v1.21.0
+## explicit; go 1.21
+github.com/gopherjs/gopherjs/js
+# github.com/gopxl/beep v1.4.1
+## explicit; go 1.21
+github.com/gopxl/beep
+github.com/gopxl/beep/mp3
+github.com/gopxl/beep/speaker
+# github.com/gorilla/css v1.0.1
+## explicit; go 1.20
+github.com/gorilla/css/scanner
+# github.com/hack-pad/go-indexeddb v0.3.2
+## explicit; go 1.18
+github.com/hack-pad/go-indexeddb/idb
+github.com/hack-pad/go-indexeddb/idb/internal/jscache
+# github.com/hack-pad/safejs v0.1.1
+## explicit; go 1.18
+github.com/hack-pad/safejs
+github.com/hack-pad/safejs/internal/catch
+github.com/hack-pad/safejs/internal/stackerr
+# github.com/hajimehoshi/go-mp3 v0.3.4
+## explicit; go 1.14
+github.com/hajimehoshi/go-mp3
+github.com/hajimehoshi/go-mp3/internal/bits
+github.com/hajimehoshi/go-mp3/internal/consts
+github.com/hajimehoshi/go-mp3/internal/frame
+github.com/hajimehoshi/go-mp3/internal/frameheader
+github.com/hajimehoshi/go-mp3/internal/huffman
+github.com/hajimehoshi/go-mp3/internal/imdct
+github.com/hajimehoshi/go-mp3/internal/maindata
+github.com/hajimehoshi/go-mp3/internal/sideinfo
+# github.com/hajimehoshi/oto v1.0.2
+## explicit; go 1.13
+github.com/hajimehoshi/oto
+github.com/hajimehoshi/oto/internal/mux
+# github.com/inconshreveable/mousetrap v1.1.0
+## explicit; go 1.18
+github.com/inconshreveable/mousetrap
+# github.com/jdeng/goheif v0.1.2
+## explicit; go 1.22.3
+github.com/jdeng/goheif
+github.com/jdeng/goheif/dav1d
+github.com/jdeng/goheif/dav1d/include/common
+github.com/jdeng/goheif/dav1d/include/compat
+github.com/jdeng/goheif/dav1d/include/compat/gcc
+github.com/jdeng/goheif/dav1d/include/compat/msvc
+github.com/jdeng/goheif/dav1d/include/dav1d
+github.com/jdeng/goheif/dav1d/src
+github.com/jdeng/goheif/dav1d/src/arm
+github.com/jdeng/goheif/dav1d/src/arm/32
+github.com/jdeng/goheif/dav1d/src/arm/64
+github.com/jdeng/goheif/dav1d/src/loongarch
+github.com/jdeng/goheif/dav1d/src/ppc
+github.com/jdeng/goheif/dav1d/src/riscv
+github.com/jdeng/goheif/dav1d/src/riscv/64
+github.com/jdeng/goheif/dav1d/src/win32
+github.com/jdeng/goheif/dav1d/src/x86
+github.com/jdeng/goheif/heif
+github.com/jdeng/goheif/heif/bmff
+github.com/jdeng/goheif/libde265
+github.com/jdeng/goheif/libde265/extra
+github.com/jdeng/goheif/libde265/libde265
+github.com/jdeng/goheif/libde265/libde265/arm32
+github.com/jdeng/goheif/libde265/libde265/x86
+# github.com/jeandeaual/go-locale v0.0.0-20250612000132-0ef82f21eade
+## explicit; go 1.18
+github.com/jeandeaual/go-locale
+# github.com/jezek/xgb v1.3.1
+## explicit; go 1.11
+github.com/jezek/xgb
+github.com/jezek/xgb/shape
+github.com/jezek/xgb/shm
+github.com/jezek/xgb/xcmisc
+github.com/jezek/xgb/xinerama
+github.com/jezek/xgb/xproto
+github.com/jezek/xgb/xtest
+# github.com/jezek/xgbutil v0.0.0-20260124183602-9fd151d6a51a
+## explicit; go 1.11
+github.com/jezek/xgbutil
+github.com/jezek/xgbutil/ewmh
+github.com/jezek/xgbutil/icccm
+github.com/jezek/xgbutil/xevent
+github.com/jezek/xgbutil/xprop
+# github.com/jfreymuth/pulse v0.1.3
+## explicit; go 1.12
+github.com/jfreymuth/pulse
+github.com/jfreymuth/pulse/proto
+# github.com/jmespath/go-jmespath v0.4.0
+## explicit; go 1.14
+github.com/jmespath/go-jmespath
+# github.com/jonhadfield/findexec v0.0.0-20190902195615-78db24cd4e77
+## explicit; go 1.12
+github.com/jonhadfield/findexec
+# github.com/jsummers/gobmp v0.0.0-20230614200233-a9de23ed2e25
+## explicit
+github.com/jsummers/gobmp
+# github.com/klauspost/cpuid/v2 v2.4.2
+## explicit; go 1.24.0
+github.com/klauspost/cpuid/v2
+github.com/klauspost/cpuid/v2/topology
+# github.com/kr/pretty v0.3.1
+## explicit; go 1.12
+github.com/kr/pretty
+# github.com/kr/text v0.2.0
+## explicit
+github.com/kr/text
+# github.com/ledongthuc/pdf v0.0.0-20261125152515-e8918f005efa
+## explicit; go 1.24.1
+github.com/ledongthuc/pdf
+# github.com/lucasb-eyer/go-colorful v1.4.1
+## explicit; go 1.12
+github.com/lucasb-eyer/go-colorful
+# github.com/lufia/plan9stats v0.0.0-20261101121723-be84dd9509a0
+## explicit; go 1.21
+github.com/lufia/plan9stats
+# github.com/mattn/go-colorable v0.1.16
+## explicit; go 1.18
+github.com/mattn/go-colorable
+# github.com/mattn/go-isatty v0.0.24
+## explicit; go 1.20
+github.com/mattn/go-isatty
+# github.com/mattn/go-runewidth v0.0.31
+## explicit; go 1.23
+github.com/mattn/go-runewidth
+# github.com/mattn/go-sqlite3 v1.14.53
+## explicit; go 1.21
+github.com/mattn/go-sqlite3
+# github.com/microcosm-cc/bluemonday v1.0.27
+## explicit; go 1.19
+github.com/microcosm-cc/bluemonday
+github.com/microcosm-cc/bluemonday/css
+# github.com/mitchellh/colorstring v0.0.0-20190213212951-d06e56a500db
+## explicit
+github.com/mitchellh/colorstring
+# github.com/mitchellh/go-ps v1.0.0
+## explicit; go 1.13
+github.com/mitchellh/go-ps
+# github.com/mitchellh/go-wordwrap v1.0.1
+## explicit; go 1.14
+github.com/mitchellh/go-wordwrap
+# github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646
+## explicit
+github.com/nfnt/resize
+# github.com/nicksnyder/go-i18n/v2 v2.7.0
+## explicit; go 1.26.0
+github.com/nicksnyder/go-i18n/v2/i18n
+github.com/nicksnyder/go-i18n/v2/i18n/template
+github.com/nicksnyder/go-i18n/v2/internal
+github.com/nicksnyder/go-i18n/v2/internal/plural
+# github.com/nsf/termbox-go v1.1.2
+## explicit; go 1.23.0
+github.com/nsf/termbox-go
+# github.com/otiai10/gosseract/v2 v2.4.1
+## explicit; go 1.18
+github.com/otiai10/gosseract/v2
+# github.com/pelletier/go-toml/v2 v2.4.3
+## explicit; go 1.21.0
+github.com/pelletier/go-toml/v2
+github.com/pelletier/go-toml/v2/internal/parserbridge
+github.com/pelletier/go-toml/v2/internal/tracker
+github.com/pelletier/go-toml/v2/unstable
+# github.com/peter-mount/go-kernel v1.2.0
+## explicit; go 1.12
+github.com/peter-mount/go-kernel/util/walk
+# github.com/peterbourgon/diskv/v3 v3.0.1
+## explicit; go 1.12
+github.com/peterbourgon/diskv/v3
+# github.com/pkg/errors v0.9.1
+## explicit
+github.com/pkg/errors
+# github.com/pkg/profile v1.7.0
+## explicit; go 1.13
+# github.com/power-devops/perfstat v0.0.0-20260916203055-22a1a467d9f0
+## explicit; go 1.14
+github.com/power-devops/perfstat
+# github.com/prometheus-community/pro-bing v0.9.1
+## explicit; go 1.25.0
+github.com/prometheus-community/pro-bing
+# github.com/ricochet2200/go-disk-usage/du v0.0.0-20210707232629-ac9918953285
+## explicit; go 1.15
+github.com/ricochet2200/go-disk-usage/du
+# github.com/rivo/tview v0.42.0
+## explicit; go 1.18
+github.com/rivo/tview
+# github.com/rivo/uniseg v0.4.7
+## explicit; go 1.18
+github.com/rivo/uniseg
+# github.com/rogpeppe/fastuuid v1.2.0
+## explicit; go 1.12
+github.com/rogpeppe/fastuuid
+# github.com/rogpeppe/go-internal v1.16.0
+## explicit; go 1.25
+github.com/rogpeppe/go-internal/fmtsort
+# github.com/rthornton128/goncurses v0.0.0-20251206192105-7e6d2302acca
+## explicit; go 1.15
+github.com/rthornton128/goncurses
+# github.com/russross/blackfriday/v2 v2.1.0
+## explicit
+github.com/russross/blackfriday/v2
+# github.com/rwcarlsen/goexif v0.0.0-20190401172101-9e8deecbddbd
+## explicit
+github.com/rwcarlsen/goexif/exif
+github.com/rwcarlsen/goexif/mknote
+github.com/rwcarlsen/goexif/tiff
+# github.com/rymdport/portal v0.4.2
+## explicit; go 1.19
+github.com/rymdport/portal
+github.com/rymdport/portal/filechooser
+github.com/rymdport/portal/internal/apis
+github.com/rymdport/portal/internal/convert
+github.com/rymdport/portal/internal/request
+github.com/rymdport/portal/notification
+github.com/rymdport/portal/openuri
+github.com/rymdport/portal/settings
+github.com/rymdport/portal/settings/appearance
+# github.com/sagikazarmark/locafero v0.12.0
+## explicit; go 1.23.0
+github.com/sagikazarmark/locafero
+github.com/sagikazarmark/locafero/internal/queue
+# github.com/sahilm/fuzzy v0.1.3
+## explicit; go 1.24.5
+github.com/sahilm/fuzzy
+# github.com/schollz/progressbar/v3 v3.19.1
+## explicit; go 1.25.0
+github.com/schollz/progressbar/v3
+# github.com/sergeymakinen/go-bmp v1.0.0
+## explicit; go 1.13
+github.com/sergeymakinen/go-bmp
+# github.com/sergeymakinen/go-ico v1.0.0
+## explicit; go 1.17
+github.com/sergeymakinen/go-ico
+github.com/sergeymakinen/go-ico/internal/icondir
+# github.com/shabbyrobe/xmlwriter v0.0.0-20251128030032-2fcb52763289
+## explicit; go 1.13
+github.com/shabbyrobe/xmlwriter
+# github.com/shirou/gopsutil/v4 v4.26.10
+## explicit; go 1.26.0
+github.com/shirou/gopsutil/v4/common
+github.com/shirou/gopsutil/v4/cpu
+github.com/shirou/gopsutil/v4/internal/common
+github.com/shirou/gopsutil/v4/mem
+github.com/shirou/gopsutil/v4/net
+github.com/shirou/gopsutil/v4/process
+# github.com/spf13/afero v1.15.0
+## explicit; go 1.23.0
+github.com/spf13/afero
+github.com/spf13/afero/internal/common
+github.com/spf13/afero/mem
+# github.com/spf13/cast v1.10.0
+## explicit; go 1.21.0
+github.com/spf13/cast
+github.com/spf13/cast/internal
+# github.com/spf13/cobra v1.10.2
+## explicit; go 1.15
+github.com/spf13/cobra
+# github.com/spf13/pflag v1.1.0
+## explicit; go 1.12
+github.com/spf13/pflag
+# github.com/spf13/viper v1.21.0
+## explicit; go 1.23.0
+github.com/spf13/viper
+github.com/spf13/viper/internal/encoding/dotenv
+github.com/spf13/viper/internal/encoding/json
+github.com/spf13/viper/internal/encoding/toml
+github.com/spf13/viper/internal/encoding/yaml
+github.com/spf13/viper/internal/features
+# github.com/srwiley/oksvg v0.0.0-20261128051108-63f39d1445ed
+## explicit; go 1.17
+github.com/srwiley/oksvg
+# github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592
+## explicit; go 1.17
+github.com/srwiley/rasterx
+# github.com/stoewer/go-strcase v1.4.0
+## explicit; go 1.11
+github.com/stoewer/go-strcase
+# github.com/stretchr/powerwalk v0.0.0-20151124150408-bceb9d014549
+## explicit
+github.com/stretchr/powerwalk
+# github.com/stretchr/testify v1.12.1
+## explicit; go 1.17
+github.com/stretchr/testify/assert
+github.com/stretchr/testify/assert/yaml
+github.com/stretchr/testify/internal/difflib
+github.com/stretchr/testify/internal/spew
+github.com/stretchr/testify/require
+# github.com/subosito/gotenv v1.6.0
+## explicit; go 1.18
+github.com/subosito/gotenv
+# github.com/tadvi/systray v0.0.0-20190226123456-11a2b8fa57af
+## explicit
+github.com/tadvi/systray
+# github.com/tailscale/win v0.0.0-20260619195133-2d76c33a64c1
+## explicit; go 1.24.0
+github.com/tailscale/win
+# github.com/tealeg/xlsx/v3 v3.3.13
+## explicit; go 1.18
+github.com/tealeg/xlsx/v3
+# github.com/therecipe/qt v0.0.0-20200904063919-c0c124a5770d
+## explicit
+github.com/therecipe/qt
+github.com/therecipe/qt/core
+github.com/therecipe/qt/gui
+github.com/therecipe/qt/internal
+github.com/therecipe/qt/interop/gow
+github.com/therecipe/qt/printsupport
+github.com/therecipe/qt/widgets
+# github.com/tidwall/gjson v1.20.7
+## explicit; go 1.23
+github.com/tidwall/gjson
+# github.com/tidwall/match v1.2.0
+## explicit; go 1.15
+github.com/tidwall/match
+# github.com/tidwall/pretty v1.3.1
+## explicit; go 1.16
+github.com/tidwall/pretty
+# github.com/tklauser/go-sysconf v0.4.0
+## explicit; go 1.25.0
+github.com/tklauser/go-sysconf
+# github.com/tklauser/numcpus v0.12.0
+## explicit; go 1.25.0
+github.com/tklauser/numcpus
+# github.com/umahmood/soundex v0.0.0-20200613124646-2a2ad9acb249
+## explicit
+github.com/umahmood/soundex
+# github.com/vcaesar/go-wayland v0.50.0
+## explicit; go 1.26.0
+github.com/vcaesar/go-wayland/client
+github.com/vcaesar/go-wayland/unstable/xdg-output-v1
+# github.com/vcaesar/gops v0.43.0
+## explicit; go 1.26.0
+github.com/vcaesar/gops
+# github.com/vcaesar/imgo v0.44.0
+## explicit; go 1.26.0
+github.com/vcaesar/imgo
+# github.com/vcaesar/keycode v0.20.0
+## explicit; go 1.17
+github.com/vcaesar/keycode
+# github.com/vcaesar/screenshot v0.40.1
+## explicit; go 1.26.0
+github.com/vcaesar/screenshot
+# github.com/vcaesar/tt v0.40.0
+## explicit; go 1.17
+github.com/vcaesar/tt
+# github.com/whosonfirst/walk v0.0.2
+## explicit; go 1.18
+github.com/whosonfirst/walk
+# github.com/yuin/goldmark v1.8.7
+## explicit; go 1.22
+github.com/yuin/goldmark
+github.com/yuin/goldmark/ast
+github.com/yuin/goldmark/extension
+github.com/yuin/goldmark/extension/ast
+github.com/yuin/goldmark/parser
+github.com/yuin/goldmark/renderer
+github.com/yuin/goldmark/renderer/html
+github.com/yuin/goldmark/text
+github.com/yuin/goldmark/util
+# github.com/yusufpapurcu/wmi v1.2.4
+## explicit; go 1.16
+github.com/yusufpapurcu/wmi
+# go.yaml.in/yaml/v3 v3.0.6
+## explicit; go 1.16
+go.yaml.in/yaml/v3
+# golang.org/x/crypto v0.59.0
+## explicit; go 1.26.0
+golang.org/x/crypto/cast5
+golang.org/x/crypto/sha3
+# golang.org/x/crypto/openpgp v0.1.0-deprecated
+## explicit; go 1.26.0
+golang.org/x/crypto/openpgp
+golang.org/x/crypto/openpgp/armor
+golang.org/x/crypto/openpgp/elgamal
+golang.org/x/crypto/openpgp/errors
+golang.org/x/crypto/openpgp/packet
+golang.org/x/crypto/openpgp/s2k
+# golang.org/x/exp v0.0.0-20261128033645-f63ec7c7eed0
+## explicit; go 1.26.0
+golang.org/x/exp/constraints
+# golang.org/x/exp/shiny v0.0.0-20261128033645-f63ec7c7eed0
+## explicit; go 1.26.0
+golang.org/x/exp/shiny/driver/gldriver
+golang.org/x/exp/shiny/driver/internal/drawer
+golang.org/x/exp/shiny/driver/internal/errscreen
+golang.org/x/exp/shiny/driver/internal/event
+golang.org/x/exp/shiny/driver/internal/lifecycler
+golang.org/x/exp/shiny/driver/internal/win32
+golang.org/x/exp/shiny/driver/internal/x11key
+golang.org/x/exp/shiny/screen
+# golang.org/x/image v0.48.0
+## explicit; go 1.26.0
+golang.org/x/image/bmp
+golang.org/x/image/ccitt
+golang.org/x/image/colornames
+golang.org/x/image/draw
+golang.org/x/image/font
+golang.org/x/image/internal/safemath
+golang.org/x/image/math/f64
+golang.org/x/image/math/fixed
+golang.org/x/image/riff
+golang.org/x/image/tiff
+golang.org/x/image/tiff/lzw
+golang.org/x/image/vector
+golang.org/x/image/vp8
+golang.org/x/image/vp8l
+golang.org/x/image/webp
+# golang.org/x/mobile v0.0.0-20261117202452-47699113848a
+## explicit; go 1.26.0
+golang.org/x/mobile/app
+golang.org/x/mobile/app/internal/callfn
+golang.org/x/mobile/event/key
+golang.org/x/mobile/event/lifecycle
+golang.org/x/mobile/event/mouse
+golang.org/x/mobile/event/paint
+golang.org/x/mobile/event/size
+golang.org/x/mobile/event/touch
+golang.org/x/mobile/geom
+golang.org/x/mobile/gl
+golang.org/x/mobile/internal/mobileinit
+# golang.org/x/net v0.63.0
+## explicit; go 1.26.0
+golang.org/x/net/bpf
+golang.org/x/net/html
+golang.org/x/net/html/atom
+golang.org/x/net/html/charset
+golang.org/x/net/icmp
+golang.org/x/net/internal/iana
+golang.org/x/net/internal/socket
+golang.org/x/net/ipv4
+golang.org/x/net/ipv6
+golang.org/x/net/publicsuffix
+# golang.org/x/oauth2 v0.38.0
+## explicit; go 1.26.0
+golang.org/x/oauth2
+golang.org/x/oauth2/endpoints
+golang.org/x/oauth2/github
+golang.org/x/oauth2/internal
+# golang.org/x/sync v0.25.0
+## explicit; go 1.26.0
+golang.org/x/sync/errgroup
+# golang.org/x/sys v0.50.0
+## explicit; go 1.26.0
+golang.org/x/sys/cpu
+golang.org/x/sys/plan9
+golang.org/x/sys/unix
+golang.org/x/sys/windows
+golang.org/x/sys/windows/registry
+# golang.org/x/term v0.48.0
+## explicit; go 1.26.0
+golang.org/x/term
+# golang.org/x/text v0.44.0
+## explicit; go 1.26.0
+golang.org/x/text/encoding
+golang.org/x/text/encoding/charmap
+golang.org/x/text/encoding/htmlindex
+golang.org/x/text/encoding/internal
+golang.org/x/text/encoding/internal/identifier
+golang.org/x/text/encoding/japanese
+golang.org/x/text/encoding/korean
+golang.org/x/text/encoding/simplifiedchinese
+golang.org/x/text/encoding/traditionalchinese
+golang.org/x/text/encoding/unicode
+golang.org/x/text/internal/language
+golang.org/x/text/internal/language/compact
+golang.org/x/text/internal/tag
+golang.org/x/text/internal/utf8internal
+golang.org/x/text/language
+golang.org/x/text/runes
+golang.org/x/text/transform
+golang.org/x/text/unicode/norm
+# gonum.org/v1/gonum v0.17.0
+## explicit; go 1.24.0
+gonum.org/v1/gonum/blas
+gonum.org/v1/gonum/blas/blas64
+gonum.org/v1/gonum/blas/cblas128
+gonum.org/v1/gonum/blas/gonum
+gonum.org/v1/gonum/floats
+gonum.org/v1/gonum/floats/scalar
+gonum.org/v1/gonum/internal/asm/c128
+gonum.org/v1/gonum/internal/asm/c64
+gonum.org/v1/gonum/internal/asm/f32
+gonum.org/v1/gonum/internal/asm/f64
+gonum.org/v1/gonum/internal/cmplx64
+gonum.org/v1/gonum/internal/math32
+gonum.org/v1/gonum/lapack
+gonum.org/v1/gonum/lapack/gonum
+gonum.org/v1/gonum/lapack/lapack64
+gonum.org/v1/gonum/mat
+gonum.org/v1/gonum/optimize/convex/lp
+gonum.org/v1/gonum/stat
+# gopkg.in/alecthomas/kingpin.v2 v2.2.6
+## explicit
+gopkg.in/alecthomas/kingpin.v2
