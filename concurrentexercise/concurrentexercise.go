@@ -32,9 +32,15 @@ func sleepSort(values []int) []int {
 		intSlice = append(intSlice, i)
 	}
 
+	// Doesn't look like I need something like
+	// for len(intSlice) < len(values) {} which would just spin waiting for all numbers to be placed into intSlice.  Having the separate goroutine call wait and close is working.
+
 	return intSlice
 }
 
 func main() {
 	fmt.Println(sleepSort([]int{30, 20, 10}))
+	fmt.Println(sleepSort([]int{40, 30, 20, 10}))
+	fmt.Println(sleepSort([]int{50, 40, 30, 20, 10}))
+	fmt.Println(sleepSort([]int{60, 50, 40, 30, 20, 10}))
 }
