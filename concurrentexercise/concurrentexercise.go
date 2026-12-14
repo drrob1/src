@@ -10,10 +10,6 @@ import (
 
 func sleepSort(values []int) []int {
 	chnl := make(chan int, 1)
-	defer func() {
-		close(chnl)
-		//doneCh <- true
-	}()
 	intSlice := make([]int, 0, len(values))
 	wg := new(sync.WaitGroup)
 
@@ -31,8 +27,9 @@ func sleepSort(values []int) []int {
 			wg.Done()
 		}()
 	}
-	//time.Sleep(500 * time.Millisecond)   just testing to see if my problem was timing.  It is.
 	wg.Wait()
+	close(chnl)
+	time.Sleep(500 * time.Millisecond) // just testing to see if my problem was timing.  It is.
 
 	return intSlice
 }
@@ -41,5 +38,5 @@ func main() {
 	//doneCh = make(chan bool)
 	fmt.Println(sleepSort([]int{30, 20, 10}))
 	//<-doneCh
-	time.Sleep(2 * time.Second) // just testing to see if my problem was timing.  It is.
+	time.Sleep(1 * time.Second) // just testing to see if my problem was timing.  It is.
 }
