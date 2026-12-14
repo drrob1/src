@@ -13,12 +13,6 @@ func sleepSort(values []int) []int {
 	intSlice := make([]int, 0, len(values))
 	wg := new(sync.WaitGroup)
 
-	go func() {
-		for i := range chnl {
-			intSlice = append(intSlice, i)
-		}
-	}()
-
 	wg.Add(len(values))
 	for _, i := range values {
 		go func() {
@@ -27,16 +21,20 @@ func sleepSort(values []int) []int {
 			wg.Done()
 		}()
 	}
-	wg.Wait()
-	close(chnl)
-	time.Sleep(500 * time.Millisecond) // just testing to see if my problem was timing.  It is.
+	go func() { // codex said to move these calls into a separate go routine
+		wg.Wait()
+		close(chnl)
+	}()
+
+	//go func() {}()  codex said to move the receiving loop into the calling go routine.  When it didn't work, it then said to move these lines to here.
+	//                Where I first had them, they blocked (as I first thought they would.
+	for i := range chnl {
+		intSlice = append(intSlice, i)
+	}
 
 	return intSlice
 }
 
 func main() {
-	//doneCh = make(chan bool)
 	fmt.Println(sleepSort([]int{30, 20, 10}))
-	//<-doneCh
-	time.Sleep(1 * time.Second) // just testing to see if my problem was timing.  It is.
 }
