@@ -27,7 +27,7 @@ func sleepSort(values []int) []int {
 	}()
 
 	//go func() {}()  codex said to move the receiving loop into the calling go routine.  When it didn't work, it then said to move these lines to here.
-	//                Where I first had them, they blocked (as I first thought they would.
+	//                Where I first had them, they blocked (as I first thought they would).
 	for i := range chnl {
 		intSlice = append(intSlice, i)
 	}
@@ -167,7 +167,7 @@ Even if the channel closes before the last buffered value is received, Go allows
 
 A for ... range loop over a channel terminates when both conditions are satisfied:
 	- The channel has been closed.
-	- All buffered values have been received.
+	- All buffered values have been received.  (ie, the channel has been drained)
 
 4. Why you don't need a spin loop
 	You wrote this comment in your current code:
