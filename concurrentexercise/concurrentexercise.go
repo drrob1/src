@@ -26,8 +26,9 @@ func sleepSort(values []int) []int {
 		close(chnl)
 	}()
 
-	//go func() {}()  codex said to move the receiving loop into the calling go routine.  When it didn't work, it then said to move these lines to here.
-	//                Where I first had them, they blocked (as I first thought they would).
+	//  codex said to move the receiving loop into the main calling go routine.  When it didn't work, it then said to move these lines to here.
+	//  Where I first had them, they blocked (as I first thought they would).  Until I had the Wait() and Done() calls in their own goroutine.
+	//  Conclusion, the sending calls are in their own goroutines, the Wait() and Done() calls are in its own goroutine, and only the receiving loop is here in the main goroutine.
 	for i := range chnl {
 		intSlice = append(intSlice, i)
 	}
