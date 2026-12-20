@@ -17,6 +17,8 @@ Grab taxi-sha256.zip from the website and open it. The index file is sha256sum.t
 
 Dec 19 2026 -- Started to tackle this exercise from Miki Tebeka.  He provides this linear routine and asks us to make it concurrent.  Not today, too late.
 				I tested it, and it works, taking ~3.65 sec on Win11-Desktop.
+Dec 20 2026 -- It now works, and takes ~ ½ sec on Win11-Desktop.
+
 */
 
 package main
@@ -31,6 +33,7 @@ import (
 	"os"
 	"path"
 	"strings"
+	"sync"
 	"time"
 )
 
@@ -85,28 +88,40 @@ func main() {
 	}
 	defer file.Close()
 
+	// First get a map of the signatures in the sha256sum file
 	sigs, err := parseSigFile(file)
 	if err != nil {
 		log.Fatalf("error: %s", err)
 	}
 
+	// Now for each entry in the map, check against the actual files.  I think here is where concurrency is intended.  Just as in my own fsha, I don't need channels here.
+	// However, I do need a waitgroup.  At first, I forgot this and the code did nothing in 500 μs.
+
 	start := time.Now()
 	ok := true
+	var wg sync.WaitGroup
+	wg.Add(len(sigs))
+
 	for name, signature := range sigs {
 		fileName := path.Join(rootDir, name) + ".bz2"
-		sig, err := fileSig(fileName)
-		if err != nil {
-			fmt.Fprintf(os.Stderr, "error: %s - %s\n", fileName, err)
-			ok = false
-			continue
-		}
+		go func() {
+			defer wg.Done()
+			sig, err := fileSig(fileName)
+			//fmt.Printf("filename: %s, signature: %q, error: %v\n", fileName, sig, err)  Not needed after I added the waitgroup.
+			if err != nil {
+				fmt.Fprintf(os.Stderr, "error: %s - %s\n", fileName, err)
+				ok = false
+				return
+			}
 
-		if sig != signature {
-			ok = false
-			fmt.Printf("error: %s mismatch\n", fileName)
-		}
+			if sig != signature {
+				ok = false
+				fmt.Printf("error: %s mismatch\n", fileName)
+			}
+		}()
 	}
 
+	wg.Wait()
 	duration := time.Since(start)
 	fmt.Printf("processed %d files in %v\n", len(sigs), duration)
 	if !ok {
