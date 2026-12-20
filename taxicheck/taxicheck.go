@@ -18,6 +18,8 @@ Grab taxi-sha256.zip from the website and open it. The index file is sha256sum.t
 Dec 19 2026 -- Started to tackle this exercise from Miki Tebeka.  He provides this linear routine and asks us to make it concurrent.  Not today, too late.
 				I tested it, and it works, taking ~3.65 sec on Win11-Desktop.
 Dec 20 2026 -- It now works, and takes ~ ½ sec on Win11-Desktop.
+				His solution does not use a waitgroup as he didn't cover it yet.  It does use channels, which he did cover.  He emphasizes that he did not alter code that he knows works;
+				he added wrapper code that handles the concurrency.  I also did this.
 
 */
 
