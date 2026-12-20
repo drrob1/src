@@ -43,6 +43,7 @@ few/testdata/
 detox/testdata/
 duf/
 .cache/
+vendor/
 
 [user]
 	name = rob
