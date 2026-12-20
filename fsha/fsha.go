@@ -105,6 +105,8 @@ import (
    6 Sep 24 -- tweaked the output message in matchOrNoMatch.
 ------------------------------------------------------------------------------------------------------------------------------------------------------
    7 May 26 -- Now called fsha; it's about time as I've been calling it fsha for ~2 yrs.
+  20 Dec 26 -- Summary: reads the sha file line by line, and after determining the hash type and populating a variable of type hashType struct, call matchOrNoMatch concurrently in the last
+				line of the for {} loop.  Since matchOrNoMatch does the screen output, no channels are needed.
 */
 
 const LastCompiled = "7 May 2026"
