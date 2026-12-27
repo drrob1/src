@@ -14,7 +14,7 @@ import (
 )
 
 /*
-  26 Dec 26 -- Started typing this in from Linux Magazine #311, Oct 2026 that I read while in Fla
+  26 Dec 26 -- Started typing this in from Linux Magazine #311, Oct 2026, p 44ff that I read while in Fla
 */
 
 func updateGifs(tiles []*Tile) {
