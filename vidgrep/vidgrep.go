@@ -32,7 +32,14 @@ func readInput() []*Tile {
 			tiles = append(tiles, NewTile(p))
 		}
 	}
-	fmt.Println("tiles:", tiles)
+	fmt.Println("tiles:", len(tiles))
+	if len(tiles) > 0 {
+		for _, tile := range tiles {
+			fmt.Printf("%s  ", tile.Path)
+		}
+		fmt.Println()
+	}
+
 	return tiles
 }
 
