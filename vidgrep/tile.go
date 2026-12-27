@@ -22,11 +22,16 @@ type Tile struct {
 	content  *fyne.Container
 	border   *canvas.Rectangle
 	vbox     *fyne.Container
-	Selected bool
+	Selected bool // indicates whether the widget has been selected by user clicking on it.  Tapped() updates the Selected field and changes the border color to blue.
 }
 
 var PeepSize = fyne.NewSize(100, 100)
 
+// NewTile -- Constructor accepts the name of a video file to be displayed, sets text in label widget to it.  Initially, the tile only displays the gray rectangle defined as NewRectangle
+//  below.
+
+//		Initially the border stroke color is white to indicate that it's not selected.  That is, it's there but not visible.  Later, main() will call Update() to replace the gray rectangle
+//	 with an animated GIF image.
 func NewTile(path string) *Tile {
 	t := &Tile{
 		Path: path,
@@ -54,7 +59,7 @@ func (t *Tile) CreateRenderer() fyne.WidgetRenderer {
 	return widget.NewSimpleRenderer(t.content)
 }
 
-func (t *Tile) Tapped(*fyne.PointEvent) {
+func (t *Tile) Tapped(*fyne.PointEvent) { // left click
 	if t.Selected {
 		t.Selected = false
 		t.border.StrokeColor = color.White
@@ -66,7 +71,7 @@ func (t *Tile) Tapped(*fyne.PointEvent) {
 	t.border.Refresh()
 }
 
-func (t *Tile) TappedSecondary(*fyne.PointEvent) {
+func (t *Tile) TappedSecondary(*fyne.PointEvent) { // right click
 	cmd := exec.Command("/bin/sh", "vlc", t.Path)
 	err := cmd.Start()
 	if err != nil {
