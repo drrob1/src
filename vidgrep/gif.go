@@ -4,9 +4,7 @@ import (
 	"bytes"
 	"fmt"
 	"log"
-	"os"
 	"os/exec"
-	"path/filepath"
 	"sync"
 
 	"fyne.io/fyne/v2/storage"
@@ -27,7 +25,8 @@ func updateGifs(tiles []*Tile) {
 			sem <- struct{}{}
 			defer func() { <-sem }()
 
-			tmp := filepath.Join(os.TempDir(), fmt.Sprintf("preview_%d.gif", i))
+			//tmp := filepath.Join(os.TempDir(), fmt.Sprintf("preview-%d.gif", i))
+			tmp := fmt.Sprintf("preview-%d.gif", i)
 			if err := generateGif(tile.Path, tmp); err != nil {
 				log.Println(err)
 				return
@@ -47,12 +46,14 @@ func updateGifs(tiles []*Tile) {
 }
 
 func generateGif(in, out string) error {
-	cmd := exec.Command("ffmpeg", "‑y",
+	cmd := exec.Command("ffmpeg",
+		// "‑y", not working for me.  Getting error about output format for -v.  Not sure why 'y' becomes 'v'
 		"‑i", in,
 		"‑ss", "10",
 		"‑t", "3",
 		"‑vf", "fps=10,scale=200:‑1:flags=lanczos", out,
 	)
+	fmt.Println("ffmpeg:", cmd)
 	var stderr bytes.Buffer
 	cmd.Stderr = &stderr
 	err := cmd.Run()
