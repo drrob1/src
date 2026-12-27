@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 
 	"fyne.io/fyne/v2"
@@ -15,17 +16,23 @@ import (
 
 /*
   26 Dec 26 -- Started typing this in from Linux Magazine #311, Oct 2026, p 44ff that I read while in Fla
+  27 Dec 26 -- It compiled yesterday.  I changed the file extension validation routine to include all video extensions, not just the original "mov"
 */
 
 func readInput() []*Tile {
 	var tiles []*Tile
 	sc := bufio.NewScanner(os.Stdin)
+	videoFileExp := regexp.MustCompile("(mov)|(mp4)|(wmv)|(webm)|(mkv)")
+	fmt.Printf("videoFilesExp: %s\n", videoFileExp.String())
 	for sc.Scan() {
 		p := sc.Text()
-		if strings.ToLower(filepath.Ext(p)) == ".mov" {
+		ext := strings.ToLower(filepath.Ext(p))
+		fmt.Printf("p: %s, ext: %s\n", p, ext)
+		if videoFileExp.MatchString(ext) {
 			tiles = append(tiles, NewTile(p))
 		}
 	}
+	fmt.Println("tiles:", tiles)
 	return tiles
 }
 
