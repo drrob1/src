@@ -16,10 +16,11 @@ import (
 	"strings"
 	"time"
 
-	ct "github.com/daviddengcn/go-colortext"
-	ctfmt "github.com/daviddengcn/go-colortext/fmt"
 	hpcalc "src/hpcalc2"
 	"src/makesubst"
+
+	ct "github.com/daviddengcn/go-colortext"
+	ctfmt "github.com/daviddengcn/go-colortext/fmt"
 )
 
 /*
@@ -68,14 +69,14 @@ REVISION HISTORY
 
 /*
 22 Aug 16 -- Started conversion to Go, as rpn.go.
- 8 Sep 16 -- Finished coding started 26 Aug 16 as rpng.go, adding functionality from hppanel, ie, persistant storage, a display tape and operator substitutions = or + and ; for *.
+ 8 Sep 16 -- Finished coding started 26 Aug 16 as rpng.go, adding functionality from hppanel, ie, persistent storage, a display tape and operator substitutions = or + and ; for *.
 11 Sep 16 -- Changed stack and storage files to use gob package and only use one Storage file.
  1 Oct 16 -- Made the stack display when the program starts.
  4 Oct 16 -- Made the storage registers display when the program starts.
  7 Oct 16 -- Changed default dump to DUMPFIXED.   Input is now using splitfunc by space delimited words instead of whole lines.
       				Conversion to ScanWords means I cannot get an empty string back unless ^C or ^D.  So needed (Q)uit, EXIT, STOP.
  8 Oct 16 -- Updated the prompt to say (Q)uit to exit instead of Enter to exit, and sto command calls WriteRegToScreen()
- 9 Oct 16 -- Added ability to enter hex numbers like in C, or GoLang, etc, using the "0x" prefix.
+ 9 Oct 16 -- Added ability to enter hex numbers like in C, or GoLang, etc., using the "0x" prefix.
 21 Oct 16 -- Decided that sto command should not also dump stack, as the stack does not change.
 28 Oct 16 -- Will clear screen in between command calls.  This is before I play with termbox or goterm
 31 Oct 16 -- Since clear screen works, I'll have the stack and reg's displayed more often.
@@ -288,7 +289,7 @@ func main() {
 
 		INBUF = strings.ToUpper(INBUF)
 		DisplayTape = append(DisplayTape, INBUF) // This is an easy way to capture everything.
-		// These commands are not run thru hpcalc as they are processed before calling GetResult.
+		// These commands are not run through hpcalc as they are processed before calling GetResult.
 		realtknslice := tknptr.RealTokenSlice(INBUF)
 
 		for _, rtkn := range realtknslice {
